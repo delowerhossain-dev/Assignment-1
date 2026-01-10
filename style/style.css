@@ -136,4 +136,148 @@
     background: rgba(255, 255, 255, 0.15);
 }
 
+.notes-section {
+    padding: 100px 20px;
+    background-color: #c4cfd937;
+}
+
+.notes-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* Heading */
+.notes-container h2 {
+    font-size: 42px;
+    font-weight: 700;
+    color: #0b2239;
+    margin-bottom: 12px;
+}
+
+.notes-subtitle {
+    font-size: 16px;
+    color: #6b7c8f;
+    max-width: 650px;
+    margin: 0 auto 60px;
+}
+
+/* Grid */
+.notes-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+/* Card */
+.note-card {
+    background: #ffffff;
+    padding: 40px 25px;
+    /* border: 1px solid rgb(221, 215, 215); */
+    border-radius: 8px;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease;
+}
+
+/* Icon */
+.icon {
+    width: 60px;
+    height: 60px;
+    background: #ff5a5a;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+}
+
+.icon img {
+    width: 28px;
+    height: 28px;
+}
+
+/* Text */
+.note-card h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #0b2239;
+    margin-bottom: 10px;
+}
+
+.note-card p {
+    font-size: 15px;
+    color: #6b7c8f;
+    line-height: 1.6;
+}
+
+/* style for brain section */
+.brain-section {
+    padding: 120px 20px;
+    background: #ffffff;
+}
+
+.brain-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+}
+
+/* Left Image */
+.brain-image img {
+    width: 100%;
+    max-width: 480px;
+    display: block;
+    margin: auto;
+}
+
+/* Right Content */
+.brain-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #4caf82;
+    letter-spacing: 1px;
+}
+
+.brain-content h2 {
+    font-size: 42px;
+    color: #0b2239;
+    margin: 14px 0 20px;
+    line-height: 1.2;
+}
+
+.brain-desc {
+    font-size: 16px;
+    color: #6b7c8f;
+    line-height: 1.7;
+    max-width: 520px;
+    margin-bottom: 30px;
+}
+
+.brain-list {
+    list-style: none;
+    padding: 0;
+}
+
+.brain-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    font-size: 16px;
+    color: #0b2239;
+    margin-bottom: 14px;
+    line-height: 1.6;
+}
+
+.brain-list li img {
+    width: 18px;
+    height: 18px;
+    margin-top: 4px; /* aligns icon with text */
+    flex-shrink: 0;
+}
+
+
+
 
