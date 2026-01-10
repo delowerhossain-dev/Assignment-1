@@ -1,42 +1,49 @@
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
-.navbar{
+
+.navbar {
     display: flex;
     justify-content: space-between;
     align-items: center;
     background-color: #FBFBFB;
     margin: 16px 120px;
 }
-.logo{
-  gap: 10px;
+
+.logo {
+    gap: 10px;
 }
-.li-link{
+
+.li-link {
     display: flex;
     list-style: none;
     gap: 30px;
 }
-.li-link a{
+
+.li-link a {
     text-decoration: none;
     color: #000000;
     font-size: 16px;
     font-weight: 500px;
 }
-.li-link a:hover{
+
+.li-link a:hover {
     color: 2e7d5a;
 }
-.btn-a{
+
+.btn-a {
     padding: 10px 20px;
     background-color: #469165;
     color: white;
     border-radius: 6px;
     font-weight: bold;
     font-size: 15px;
-    
+
 }
-.btn-a :hover{
+
+.btn-a :hover {
     color: #2e7d5a;
 }
 
@@ -137,7 +144,10 @@
 }
 
 .notes-section {
-    padding: 100px 20px;
+    padding-top: 60px;
+    /* padding-bottom: 60px; */
+    padding-left: 20px;
+    padding-right: 20px;
     background-color: #c4cfd937;
 }
 
@@ -174,8 +184,11 @@
     background: #ffffff;
     padding: 40px 25px;
     /* border: 1px solid rgb(221, 215, 215); */
-    border-radius: 8px;
-    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.05);
+    /* border-radius: 8px; */
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 0;
+    border-bottom-left-radius: 0;
     transition: transform 0.3s ease;
 }
 
@@ -212,7 +225,10 @@
 
 /* style for brain section */
 .brain-section {
-    padding: 120px 20px;
+    padding-top: 60px;
+    padding-bottom: 60px;
+    padding-left: 20px;
+    padding-right: 20px;
     background: #ffffff;
 }
 
@@ -274,10 +290,141 @@
 .brain-list li img {
     width: 18px;
     height: 18px;
-    margin-top: 4px; /* aligns icon with text */
+    margin-top: 4px;
     flex-shrink: 0;
 }
 
+/* cta section */
+.cta-section {
+    /* padding-top: 60px; */
+    /* padding-bottom: 60px; */
+    padding-left: 20px;
+    padding-right: 20px;
+    background: #ffffff;
+}
 
+.cta-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: #faf8f2;
+    border-radius: 14px;
+    padding: 80px 20px;
+    text-align: center;
+}
 
+/* Heading */
+.cta-container h2 {
+    font-size: 42px;
+    font-weight: 700;
+    color: #0b2239;
+    margin-bottom: 16px;
+}
 
+/* Subtitle */
+.cta-subtitle {
+    font-size: 16px;
+    color: #6b7c8f;
+    line-height: 1.6;
+    margin-bottom: 36px;
+}
+
+/* Button */
+.cta-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: #4caf82;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 14px 26px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+.cta-btn span {
+    font-size: 18px;
+}
+
+.cta-btn:hover {
+    background: #3e9c70;
+    transform: translateY(-2px);
+}
+
+/* Footer Note */
+.cta-note {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #6b7c8f;
+}
+
+.footer {
+    background: linear-gradient(180deg, #02182b, #001325);
+    padding-top: 60px;
+    padding-bottom: 60px;
+    padding-left: 20px;
+    padding-right: 20px;
+    color: #ffffff;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Logo */
+.footer-logo img {
+    width: 160px;
+}
+
+/* Social */
+.footer-social p {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 14px;
+}
+
+.social-icons a {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.social-icons a:hover {
+    background: rgba(255, 255, 255, 0.25);
+}
+
+.social-icons img {
+    width: 16px;
+}
+
+/* Bottom */
+.footer-bottom {
+    max-width: 1200px;
+    margin: 40px auto 0;
+    text-align: center;
+}
+
+.footer-bottom span {
+    display: block;
+    height: 1px;
+    background: rgba(255, 255, 255, 0.15);
+    margin-bottom: 16px;
+}
+
+.footer-bottom p {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.75);
+}
